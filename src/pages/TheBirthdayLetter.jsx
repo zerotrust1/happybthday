@@ -28,8 +28,8 @@ function TheBirthdayLetter() {
                         hope Allah bless you and let happiness comes to
                         you in every single seconds.
                     </p>
-                    <p style={{ textAlign: "right" }}>with love,</p>
-                    <p style={{ textAlign: "right" }}>sky</p>
+                    <p style={{ textAlign: "right" }}>greets,</p>
+                    <p style={{ textAlign: "right" }}>rel</p>
                 </div>
             </div>
 
